@@ -1,0 +1,148 @@
+
+import { ProductModel } from './types';
+
+export const PRODUCT_DATA: ProductModel[] = [
+  {
+    id: '3M2T',
+    modelName: '3尺2抽矮櫃(900*450*740)',
+    parts: [
+      { id: '3m2t-p1', name: '天蓋', specs: '0.7*530*958.5', baseQty: 1 },
+      { id: '3m2t-p2', name: '地蓋', specs: '0.6*462*923', baseQty: 1 },
+      { id: '3m2t-p3', name: '地蓋橫梁', specs: '0.8*119*905', baseQty: 1 },
+      { id: '3m2t-p4', name: '中格', specs: '0.6*490*704', baseQty: 1  },
+      { id: '3m2t-p5', name: '桶身', specs: '0.6*761*1845', baseQty: 1 },
+      { id: '3m2t-p6', name: '軌道前保強左', specs: '0.6*108*646', baseQty: 1 },
+      { id: '3m2t-p7', name: '軌道前保強右', specs: '0.6*133*646', baseQty: 1 },
+      { id: '3m2t-p8', name: '軌道後保強後', specs: '0.6*80*646', baseQty: 4 },
+      { id: '3m2t-p9', name: '開門', specs: '0.7*692*468', baseQty: 1 },
+      { id: '3m2t-p10', name: '門角鐵', specs: '0.7*40*645', baseQty: 1 },
+      { id: '3m2t-p11', name: '抽屜頭外蓋', specs: '0.7*355*452', baseQty: 2 },
+      { id: '3m2t-p12', name: '抽屜頭內蓋', specs: '0.5*468*360', baseQty: 2 },
+      { id: '3m2t-p13', name: '開門保強', specs: '0.5*90*634', baseQty: 1 },
+      { id: '3m2t-p14', name: '抽屜身', specs: '0.5*728*405', baseQty: 2 },
+      { id: '3m2t-p15', name: '抽屜尾', specs: '0.5*154*385', baseQty: 2 },
+      { id: '3m2t-p16', name: '格版', specs: '0.7*430*469', baseQty: 1 },
+    ]
+  },
+  {
+    id: '4M2T',
+    modelName: '4尺2抽矮櫃(1180*450*740)',
+    parts: [
+      { id: '4m2t-p1', name: '天蓋', specs: '0.7*530*1238.5', baseQty: 1 },
+      { id: '4m2t-p2', name: '地蓋', specs: '0.6*462*1203', baseQty: 1 },
+      { id: '4m2t-p3', name: '地蓋橫梁', specs: '0.8*119*1185', baseQty: 1 },
+      { id: '4m2t-p4', name: '中格', specs: '0.6*490*704', baseQty: 2  },
+      { id: '4m2t-p5', name: '桶身', specs: '0.6*761*2125', baseQty: 1 },
+      { id: '4m2t-p6', name: '軌道前保強左', specs: '0.6*108*646', baseQty: 1 },
+      { id: '4m2t-p7', name: '軌道前保強右', specs: '0.6*133*646', baseQty: 1 },
+      { id: '4m2t-p8', name: '軌道後保強後', specs: '0.6*80*646', baseQty: 2 },
+      { id: '4m2t-p9', name: '開門', specs: '0.7*692*390', baseQty: 2 },
+      { id: '4m2t-p10', name: '門角鐵', specs: '0.7*40*645', baseQty: 2 },
+      { id: '4m2t-p11', name: '抽屜頭外蓋', specs: '0.7*355*452', baseQty: 2 },
+      { id: '4m2t-p12', name: '抽屜頭內蓋', specs: '0.5*468*360', baseQty: 2 },
+      { id: '4m2t-p13', name: '開門保強', specs: '0.5*90*634', baseQty: 2 },
+      { id: '4m2t-p14', name: '抽屜身', specs: '0.5*728*405', baseQty: 2 },
+      { id: '4m2t-p15', name: '抽屜尾', specs: '0.5*154*385', baseQty: 2 },
+      { id: '4m2t-p16', name: '格版', specs: '0.7*430*391.5', baseQty: 2 },
+    ]
+  },
+  {
+    id: '6M4T',
+    modelName: '6尺4抽矮櫃(1760*450*740)',
+    parts: [
+      { id: '6m4t-p1', name: '天蓋', specs: '0.7*530*1818.5', baseQty: 1 },
+      { id: '6m4t-p2', name: '地蓋', specs: '0.6*462*1783', baseQty: 1 },
+      { id: '6m4t-p3', name: '地蓋橫梁', specs: '0.8*119*1765', baseQty: 1 },
+      { id: '6m4t-p4', name: '中格', specs: '0.6*490*704', baseQty: 3  },
+      { id: '6m4t-p5', name: '桶身', specs: '0.6*761*2705', baseQty: 1 },
+      { id: '6m4t-p6', name: '軌道前保強左', specs: '0.6*108*646', baseQty: 1 },
+      { id: '6m4t-p7', name: '軌道前保強右', specs: '0.6*133*646', baseQty: 2 },
+      { id: '6m4t-p8', name: '軌道後保強後', specs: '0.6*80*646', baseQty: 3 },
+      { id: '6m4t-p9', name: '開門', specs: '0.7*692*457', baseQty: 2 },
+      { id: '6m4t-p10', name: '門角鐵', specs: '0.7*40*645', baseQty: 2 },
+      { id: '6m4t-p11', name: '抽屜頭外蓋', specs: '0.7*355*452', baseQty: 4 },
+      { id: '6m4t-p12', name: '抽屜頭內蓋', specs: '0.5*468*360', baseQty: 4 },
+      { id: '6m4t-p13', name: '開門保強', specs: '0.5*90*634', baseQty: 2 },
+      { id: '6m4t-p14', name: '抽屜身', specs: '0.5*728*405', baseQty: 4 },
+      { id: '6m4t-p15', name: '抽屜尾', specs: '0.5*154*385', baseQty: 4 },
+      { id: '6m4t-p16', name: '格版', specs: '0.7*430*458.5', baseQty: 2 },
+    ]
+  },
+  {
+    id: '6M2T',
+    modelName: '6尺2抽矮櫃(1760*450*740)',
+    parts: [
+      { id: '6m2t-p1', name: '天蓋', specs: '0.7*530*1818.5', baseQty: 1 },
+      { id: '6m2t-p2', name: '地蓋', specs: '0.6*462*1783', baseQty: 1 },
+      { id: '6m2t-p3', name: '地蓋橫梁', specs: '0.8*119*1765', baseQty: 1 },
+      { id: '6m2t-p4', name: '中格', specs: '0.6*490*704', baseQty: 1  },
+      { id: '6m2t-p5', name: '桶身', specs: '0.6*761*2705', baseQty: 1 },
+      { id: '6m2t-p6', name: '軌道前保強左', specs: '0.6*108*646', baseQty: 1 },
+      { id: '6m2t-p7', name: '軌道前保強右', specs: '0.6*133*646', baseQty: 1 },
+      { id: '6m2t-p8', name: '軌道後保強後', specs: '0.6*80*646', baseQty: 2 },
+      { id: '6m2t-p9', name: '鐵拉門', specs: '0.7*685*706', baseQty: 2 },
+      { id: '6m2t-p10', name: '拉門輪台', specs: '0.7*41*657', baseQty: 2 },
+      { id: '6m2t-p11', name: '抽屜頭外蓋', specs: '0.7*355*452', baseQty: 2 },
+      { id: '6m2t-p12', name: '抽屜頭內蓋', specs: '0.5*468*360', baseQty: 2 },
+      { id: '6m2t-p13', name: '抽屜身', specs: '0.5*728*405', baseQty: 2 },
+      { id: '6m2t-p14', name: '抽屜尾', specs: '0.5*154*385', baseQty: 2 },
+      { id: '6m2t-p15', name: '拉門天溝', specs: '0.4*172*1272', baseQty: 1 },
+      { id: '6m2t-p16', name: '格版', specs: '0.7*430*1337', baseQty: 1 },
+      { id: '6m2t-p17', name: '格版保強', specs: '0.4*112*1290', baseQty: 1 },
+      { id: '6m2t-p18', name: '地蓋保強', specs: '0.4*405*52', baseQty: 2 },
+    ]
+  },
+  {
+    id: '3M3T',
+    modelName: '3尺3抽卷宗(900*450*1061)',
+    parts: [
+      { id: '3m3t-p1', name: '天蓋', specs: '0.7*530*958.5', baseQty: 1 },
+      { id: '3m3t-p2', name: '地蓋', specs: '0.6*462*923', baseQty: 1 },
+      { id: '3m3t-p3', name: '地蓋橫梁', specs: '0.8*119*905', baseQty: 1 },
+      { id: '3m3t-p4', name: '中格', specs: '0.6*490*1026', baseQty: 1  },
+      { id: '3m3t-p5', name: '桶身', specs: '0.6*1083*1845', baseQty: 1 },
+      { id: '3m3t-p6', name: '軌道前保強左', specs: '0.6*108*968', baseQty: 1 },
+      { id: '3m3t-p7', name: '軌道前保強右', specs: '0.6*133*968', baseQty: 1 },
+      { id: '3m3t-p8', name: '軌道後保強後', specs: '0.6*80*968', baseQty: 2 },
+      { id: '3m3t-p9', name: '開門', specs: '0.7*1014*468', baseQty: 1 },
+      { id: '3m3t-p10', name: '門角鐵', specs: '0.7*40*967', baseQty: 1 },
+      { id: '3m3t-p11', name: '抽屜頭外蓋', specs: '0.7*355*452', baseQty: 3 },
+      { id: '3m3t-p12', name: '抽屜頭內蓋', specs: '0.5*468*360', baseQty: 3 },
+      { id: '3m3t-p13', name: '開門保強', specs: '0.5*90*954', baseQty: 1 },
+      { id: '3m3t-p14', name: '抽屜身', specs: '0.5*728*405', baseQty: 3 },
+      { id: '3m3t-p15', name: '抽屜尾', specs: '0.5*154*385', baseQty: 3 },
+      { id: '3m3t-p16', name: '格版', specs: '0.7*430*469', baseQty: 2 },
+    ]
+  },
+  {
+    id: '4M3T',
+    modelName: '4尺3抽卷宗(1180*450*1061)',
+    parts: [
+      { id: '4m3t-p1', name: '天蓋', specs: '0.7*530*1238.5', baseQty: 1 },
+      { id: '4m3t-p2', name: '地蓋', specs: '0.6*462*1203', baseQty: 1 },
+      { id: '4m3t-p3', name: '地蓋橫梁', specs: '0.8*119*1185', baseQty: 1 },
+      { id: '4m3t-p4', name: '中格', specs: '0.6*490*1026', baseQty: 2  },
+      { id: '4m3t-p5', name: '桶身', specs: '0.6*1083*2125', baseQty: 1 },
+      { id: '4m3t-p6', name: '軌道前保強左', specs: '0.6*108*968', baseQty: 2 },
+      { id: '4m3t-p7', name: '軌道前保強右', specs: '0.6*133*968', baseQty: 2 },
+      { id: '4m3t-p8', name: '軌道後保強後', specs: '0.6*80*968', baseQty: 4 },
+      { id: '4m3t-p9', name: '開門', specs: '0.7*1014*390', baseQty: 2 },
+      { id: '4m3t-p10', name: '門角鐵', specs: '0.7*40*967', baseQty: 2 },
+      { id: '4m3t-p11', name: '抽屜頭外蓋', specs: '0.7*355*452', baseQty: 3 },
+      { id: '4m3t-p12', name: '抽屜頭內蓋', specs: '0.5*468*360', baseQty: 3 },
+      { id: '4m3t-p13', name: '開門保強', specs: '0.5*90*954', baseQty: 2 },
+      { id: '4m3t-p14', name: '抽屜身', specs: '0.5*728*405', baseQty: 3 },
+      { id: '4m3t-p15', name: '抽屜尾', specs: '0.5*154*385', baseQty: 3 },
+      { id: '4m3t-p16', name: '格版', specs: '0.7*430*391.5', baseQty: 4 },
+    ]
+  },
+
+];
+
+export const CUSTOM_CATEGORIES = [
+  '廚具櫥櫃',
+  '不鏽鋼門窗',
+  '客製化展示架',
+  '五金零組件',
+  '其他訂做項目'
+];
